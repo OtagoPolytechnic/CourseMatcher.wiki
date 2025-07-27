@@ -35,8 +35,6 @@ FastAPI is a modern Python web framework optimized for APIs and asynchronous ope
 
 ### Learning Resources
 - [FastAPI Official Docs](https://fastapi.tiangolo.com/)  
-- YouTube: [FastAPI Crash Course – FreeCodeCamp](https://www.youtube.com/watch?v=0sOvCWFmrtA)  
-- Tutorial: [Build and Deploy a FastAPI App on Render](https://render.com/docs/deploy-fastapi)
 
 ---
 
@@ -58,7 +56,6 @@ React is a declarative JavaScript library for building user interfaces. It uses 
 
 ### Learning Resources
 - [React Official Docs](https://reactjs.org/docs/getting-started.html)  
-- Udemy Course: *React – The Complete Guide*  
 - [React + Vite Setup Guide](https://vitejs.dev/guide/)
 
 ---
