@@ -102,7 +102,6 @@ Sentence Transformers provide state-of-the-art performance for semantic search a
 ### Learning Resources
 - [Sentence Transformers Docs](https://www.sbert.net/)  
 - [Getting Started Guide](https://www.sbert.net/docs/quickstart.html)  
-- HuggingFace: [Model Zoo](https://huggingface.co/sentence-transformers)
 
 ---
 
