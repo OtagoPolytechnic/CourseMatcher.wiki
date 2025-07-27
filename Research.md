@@ -79,7 +79,6 @@ Render is a cloud platform for hosting full-stack applications with support for 
 
 ### Learning Resources
 - [Render Docs: Deploy FastAPI](https://render.com/docs/deploy-fastapi)  
-- [Render + React Guide](https://render.com/docs/deploy-react)
 
 ---
 
@@ -113,7 +112,6 @@ Sentence Transformers provide state-of-the-art performance for semantic search a
 - https://fastapi.tiangolo.com/
 - https://render.com/docs/deploy-fastapi
 - https://reactjs.org/docs/getting-started.html
-- https://www.youtube.com/watch?v=0sOvCWFmrtA
 - https://sbert.net/
 - https://huggingface.co/sentence-transformers
 - https://vitejs.dev/guide/
