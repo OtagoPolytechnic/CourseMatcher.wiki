@@ -35,3 +35,47 @@ This meeting marked the official start of the project focused on comparing our B
   - Review progress on framework setup.  
   - Discuss AI API integration plans.  
   - Plan UI/styling approach.  
+
+## Meeting 2 – 28/07/2025
+
+### Attendees  
+- **Team Members:** Navheen, Krittapas
+
+### Meeting Summary  
+
+This meeting focused on reviewing the progress made on project setup, defining clearer task scopes, and assigning new responsibilities related to data structuring and UI development. The project is progressing well with the foundational frameworks established.
+
+### Key Discussion Points  
+
+1️⃣ **Framework Setup Review**  
+- Navheen confirmed that React, FastAPI, and Render were successfully set up and integrated.  
+- Krittapas reviewed the setup and gave feedback on the frontend structure.
+
+2️⃣ **Data Handling Strategy**  
+- Discussed how course descriptions will be parsed and structured for AI use.  
+- Agreed that course descriptions will be manually transferred into a JSON format to standardize them for LLM processing.
+
+3️⃣ **UI Development Planning**  
+- Initial wireframe discussions were held.  
+- Krittapas will begin work on designing and building the frontend UI components.
+
+### Task Assignment Updates  
+
+- **Navheen** will work on transforming course descriptions into JSON format and structuring them for LLM parsing.  
+- **Krittapas** will begin implementing the UI for the website using React, based on the agreed design direction.
+
+### ✅ Action Items  
+
+| Task                                                         | Assignee        | Due Date   | Status      |
+|--------------------------------------------------------------|-----------------|------------|-------------|
+| Transfer course descriptions into JSON format                | Navheen         | 31/07/2025 | In Progress |
+| Structure JSON for LLM to parse                              | Navheen         | 31/07/2025 | In Progress |
+| Design and implement frontend UI components                  | Krittapas       | 31/07/2025 | In Progress |
+
+### Next Steps & Meeting Schedule  
+
+- **Next Meeting Date:** 31/07/2025  
+- **Next Meeting Agenda:**  
+  - Review structured data formats  
+  - Demo early UI components  
+  - Finalize AI API selection and integration plan
