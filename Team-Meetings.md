@@ -64,7 +64,7 @@ This meeting focused on reviewing the progress made on project setup, defining c
 - **Navheen** will work on transforming course descriptions into JSON format and structuring them for LLM parsing.  
 - **Krittapas** will begin implementing the UI for the website using React, based on the agreed design direction.
 
-### ✅ Action Items  
+### Action Items  
 
 | Task                                                         | Assignee        | Due Date   | Status      |
 |--------------------------------------------------------------|-----------------|------------|-------------|
