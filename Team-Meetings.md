@@ -36,6 +36,8 @@ This meeting marked the official start of the project focused on comparing our B
   - Discuss AI API integration plans.  
   - Plan UI/styling approach.  
 
+---
+
 ## Meeting 2 – 28/07/2025
 
 ### Attendees  
@@ -79,3 +81,49 @@ This meeting focused on reviewing the progress made on project setup, defining c
   - Review structured data formats  
   - Demo early UI components  
   - Finalize AI API selection and integration plan
+---
+
+# Meeting 3 – 31/07/2025
+
+## Attendees  
+- **Team Members:** Navheen, Krittapas
+
+## Meeting Summary  
+This meeting focused on reviewing progress made on structuring course data, presenting the initial UI components, and discussing integration with an AI model. The team is making steady progress, with core data and interface components beginning to take shape.
+
+## Key Discussion Points  
+
+### 1️⃣ Data Structuring Progress  
+- Navheen presented the converted course descriptions in JSON format.  
+- The JSON structure was reviewed and finalized for compatibility with LLM parsing.  
+- Edge cases and inconsistencies in course descriptions were discussed, and formatting guidelines were agreed upon.
+
+### 2️⃣ Frontend UI Demo  
+- Krittapas showcased the first version of the UI components, including the homepage and course display sections.  
+- The team provided feedback on layout, responsiveness, and component organization.  
+- The current design direction was approved to move forward.
+
+### 3️⃣ AI API Integration Planning  
+- Suitable AI APIs (OpenAI, Cohere) were discussed for generating responses using the structured data.  
+- Early testing and evaluation will begin before confirming the final choice.  
+- Integration roadmap will be finalized in the next meeting.
+
+## Task Updates  
+
+| Task                                                       | Assignee  | Due Date   | Status        |
+|------------------------------------------------------------|-----------|------------|---------------|
+| Finalize and clean course JSON format                      | Navheen   | 31/07/2025 | ✅ Done        |
+| Begin testing JSON with LLM prompts                        | Navheen   | 04/08/2025 | ⏳ In Progress |
+| Improve and expand UI components (e.g., course cards, nav) | Krittapas | 04/08/2025 | ⏳ In Progress |
+| Evaluate AI APIs and test basic LLM integration            | Both      | 04/08/2025 | ⏳ In Progress |
+
+## Next Steps & Meeting Schedule  
+
+- **Next Meeting Date:** 04/08/2025  
+- **Next Meeting Agenda:**  
+  - Present prototype to the client for initial feedback  
+  - Review LLM integration test results  
+  - Confirm and finalize AI API selection  
+  - Discuss further UI/UX refinements based on client feedback
+
+---
