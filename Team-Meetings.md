@@ -1,4 +1,4 @@
-## Meeting 1 - 24/07/2025  
+# Meeting 1 - 24/07/2025  
 
 ### Attendees  
 - **Team Members:** Navheen, Krittapas  
@@ -38,7 +38,7 @@ This meeting marked the official start of the project focused on comparing our B
 
 ---
 
-## Meeting 2 – 28/07/2025
+# Meeting 2 – 28/07/2025
 
 ### Attendees  
 - **Team Members:** Navheen, Krittapas
@@ -112,10 +112,10 @@ This meeting focused on reviewing progress made on structuring course data, pres
 
 | Task                                                       | Assignee  | Due Date   | Status        |
 |------------------------------------------------------------|-----------|------------|---------------|
-| Finalize and clean course JSON format                      | Navheen   | 31/07/2025 | ✅ Done        |
-| Begin testing JSON with LLM prompts                        | Navheen   | 04/08/2025 | ⏳ In Progress |
-| Improve and expand UI components (e.g., course cards, nav) | Krittapas | 04/08/2025 | ⏳ In Progress |
-| Evaluate AI APIs and test basic LLM integration            | Both      | 04/08/2025 | ⏳ In Progress |
+| Finalize and clean course JSON format                      | Navheen   | 31/07/2025 | Done        |
+| Begin testing JSON with LLM prompts                        | Navheen   | 04/08/2025 | In Progress |
+| Improve and expand UI components (e.g., course cards, nav) | Krittapas | 04/08/2025 | In Progress |
+| Evaluate AI APIs and test basic LLM integration            | Both      | 04/08/2025 | In Progress |
 
 ## Next Steps & Meeting Schedule  
 
@@ -127,3 +127,49 @@ This meeting focused on reviewing progress made on structuring course data, pres
   - Discuss further UI/UX refinements based on client feedback
 
 ---
+
+# Meeting 4 – 04/08/2025
+
+## Attendees  
+- **Team Members:** Navheen, Krittapas  
+
+## Meeting Summary  
+This meeting focused on presenting the completed prototype to the client, reviewing LLM testing results, and planning the next phase of development. The team also discussed assigning new responsibilities related to course comparison logic, data enrichment, and UI enhancements.
+
+## Key Discussion Points  
+
+### 1️⃣ Prototype Presentation  
+- The prototype was successfully presented to the client.  
+- Client gave **positive feedback**, especially on the UI layout and navigation.  
+- Encouraged the team to continue refining and adding features to support course comparison.
+
+### 2️⃣ LLM Testing & Sentence Comparison  
+- Navheen shared initial testing progress with LLM responses using structured course JSON.  
+- The team discussed implementing a sentence comparison approach to match external course descriptions to BIT courses.
+
+### 3️⃣ Data & UI Enhancements  
+- **Navheen** will continue enriching the course description dataset with more detailed entries to improve AI accuracy.  
+- **Krittapas** will focus on building a **search bar** to enable course comparison and a **dropdown navigation bar** to let users switch between:
+  - Bachelor of Information Technology  
+  - Bachelor of Business
+
+## Task Updates  
+
+| Task                                                                 | Assignee    | Due Date   | Status        |
+|----------------------------------------------------------------------|-------------|------------|---------------|
+| Develop sentence comparison feature for course matching              | Navheen     | 07/08/2025 | In Progress    |
+| Add and format more detailed course description data                 | Navheen     | 07/08/2025 | In Progress    |
+| Build course comparison search bar                                   | Krittapas   | 07/08/2025 | In Progress    |
+| Add dropdown Navbar for BIT / Business selection                     | Krittapas   | 07/08/2025 | In Progress    |
+
+## Next Steps & Meeting Schedule  
+
+- **Next Meeting Date:** 07/08/2025  
+- **Next Meeting Agenda:**  
+  - Demo the sentence comparison feature  
+  - Review additional course description data  
+  - Test search bar and navigation dropdown  
+  - Finalize AI API choice based on results  
+  - Discuss readiness for future deployment and user testing
+
+
