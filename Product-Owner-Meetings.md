@@ -86,3 +86,50 @@ We met with David to present the results of our research and finalize the techno
   - Evaluate search accuracy and results  
   - Plan database schema and course ingestion pipeline  
 
+## Meeting 3 - 04/08/2025
+
+### Attendees  
+- **Product Owner:** David  
+- **Team Members:** Navheen, Krittapas  
+
+### Meeting Summary  
+
+We presented our current progress to David, including the structured data output and a basic frontend displaying parsed course content. David was satisfied with the team's direction and provided feedback and next steps to further enhance the project.
+
+### Key Discussion Points  
+
+1️⃣ **Progress Review**  
+- Demonstrated the structured output generated from the course outline using **GPT-4o mini**, integrated locally.  
+- Showed the **initial frontend**, which displays parsed course data from the backend.  
+- David confirmed that we're **on the right track** and encouraged us to continue refining the system.
+
+2️⃣ **Improving Course Descriptions**  
+- Current course descriptions are **too brief**.  
+- David advised that future summaries should better leverage details from the **"Aim" and "Learning Outcomes"** sections of the course outline to generate **richer, more informative descriptions**.
+
+3️⃣ **Frontend Navigation Menu**  
+- A **programme selection menu/taskbar** should be created to allow navigation across multiple degree programmes (e.g., BIT, BCS, BSE).  
+- These additional programmes do **not need to be populated** with real data yet, but the navigation **structure should be implemented**.
+
+4️⃣ **Search Functionality & Evaluation**  
+- Begin development of the **search feature** once backend data is finalized.  
+- Search results should display **courses with similar content** to the user's query using semantic comparison.  
+- Received a **course outline from another university** to use as a **test case**.  
+- A **search evaluation component** should be built to measure how accurate and relevant search results are.
+
+### Action Items  
+
+| Task | Assignee | Due Date | Status |
+|------|----------|----------|--------|
+| Improve course descriptions using detailed sections (aim, learning outcomes, etc.) | All Team Members | 11/08/2025 | In Progress |
+| Implement a programme selection menu in the frontend | All Team Members | 11/08/2025 | In Progress |
+| Finalize backend data and begin implementing search functionality | All Team Members | 11/08/2025 | In Progress |
+| Create a search evaluation component using external university course data | All Team Members | 11/08/2025 | In Progress |
+
+### Next Steps & Meeting Schedule  
+- **Next Meeting Date:** 11/08/2025  
+- **Next Meeting Agenda:**  
+  - Show improvements to course descriptions  
+  - Demo navigation menu for multiple programmes  
+  - Present initial search functionality  
+  - Review search accuracy with external course data  
