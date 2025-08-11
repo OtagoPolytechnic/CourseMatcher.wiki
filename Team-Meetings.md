@@ -225,3 +225,45 @@ This meeting focused on progress updates for the ongoing prototype development. 
   - Present updated course descriptions  
   - Discuss prototype readiness for client preview
 
+---
+
+# Meeting 6 – 11/08/2025
+
+## Attendees  
+- **Team Members:** Navheen, Krittapas  
+
+## Meeting Summary  
+This meeting focused on refining backend and frontend development tasks for the upcoming sprint. The main priorities are backend data refactoring, database integration, and improving the frontend user experience. Hosting options were also discussed, with an initial focus on Render for deployment research.
+
+## Key Discussion Points  
+
+### 1️⃣ Backend Refactoring & Database Integration  
+- **Navheen** will refactor backend data structures for better efficiency and maintainability.  
+- Begin integrating the database into the web application to enable persistent data storage.  
+- Ensure backend endpoints are optimized for frontend consumption.
+
+### 2️⃣ Frontend Improvements  
+- **Krittapas** will focus on enhancing the frontend UI and UX.  
+- Improvements will include refining navigation, improving layout responsiveness, and polishing visual design.  
+
+### 3️⃣ Hosting Research – Render  
+- **Krittapas** will research Render as a potential hosting platform for the application.  
+- Compare features, pricing, and deployment process to ensure suitability for project needs.
+
+## Task Updates  
+
+| Task                                                        | Assignee    | Due Date   | Status        |
+|-------------------------------------------------------------|-------------|------------|---------------|
+| Refactor backend data structures                            | Navheen     | 18/08/2025 | In Progress   |
+| Integrate database into web application                     | Navheen     | 18/08/2025 | In Progress   |
+| Implement frontend UI/UX improvements                       | Krittapas   | 18/08/2025 | In Progress   |
+| Research hosting setup on Render                            | Krittapas   | 18/08/2025 | In Progress   |
+
+## Next Steps & Meeting Schedule  
+
+- **Next Meeting Date:** 14/08/2025  
+- **Next Meeting Agenda:**  
+  - Review backend data refactoring progress  
+  - Demo database integration with web app  
+  - Showcase updated frontend improvements  
+  - Present findings from Render hosting research
