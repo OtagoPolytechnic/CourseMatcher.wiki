@@ -174,4 +174,54 @@ This meeting focused on presenting the completed prototype to the client, review
 
 ---
 
+# Meeting 5 – 07/08/2025
+
+## Attendees  
+- **Team Members:** Navheen, Krittapas  
+
+## Meeting Summary  
+This meeting focused on progress updates for the ongoing prototype development. The team discussed current tasks, which include implementing a search bar, adding a program navigation menu, and enhancing course descriptions for better quality comparisons. No major blockers were identified, but work is still in progress for all features.
+
+## Key Discussion Points  
+
+### 1️⃣ Prototype Progress  
+- The prototype is still under development — not yet ready for a client demo.  
+- Both team members are working on UI improvements and content enhancements.  
+- Current efforts are aimed at ensuring all navigation and search features are functional for the next internal review.
+
+### 2️⃣ Search Bar Implementation  
+- **Objective:** Enable users to search for courses to support future course comparison functionality.  
+- The search bar should integrate with the planned course data model for filtering and matching.  
+- Basic UI is being set up; backend search logic will be integrated later.
+
+### 3️⃣ Program Navigation Menu / Taskbar  
+- **Objective:** Allow browsing between different degree programs via dropdown or tabs.  
+- Programs to include:  
+  - Bachelor of Information Technology  
+  - Bachelor of Business  
+  - Bachelor of Design  
+  - Bachelor of Culinary Arts  
+- No actual program data required yet — only navigation structure and routing preparation.
+
+### 4️⃣ Course Description Enhancements  
+- Current course descriptions are too brief.  
+- **Action:** Use details from the "Aim", "Learning Outcomes", and related sections in course outlines to generate richer, more structured summaries.  
+- This will improve the quality of AI-driven course comparisons later.
+
+## Task Updates  
+
+| Task                                                                                  | Assignee    | Due Date   | Status        |
+|---------------------------------------------------------------------------------------|-------------|------------|---------------|
+| Build search bar for course comparison                                                | Krittapas   | 14/08/2025 | In Progress   |
+| Add dropdown or tab navigation for program selection                                 | Krittapas   | 14/08/2025 | In Progress   |
+| Expand and structure course descriptions using Aim / Learning Outcomes data           | Navheen     | 14/08/2025 | In Progress   |
+
+## Next Steps & Meeting Schedule  
+
+- **Next Meeting Date:** 11/08/2025  
+- **Next Meeting Agenda:**  
+  - Review search bar progress and test basic functionality  
+  - Demo navigation menu between programs  
+  - Present updated course descriptions  
+  - Discuss prototype readiness for client preview
 
