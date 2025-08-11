@@ -133,3 +133,49 @@ We presented our current progress to David, including the structured data output
   - Demo navigation menu for multiple programmes  
   - Present initial search functionality  
   - Review search accuracy with external course data  
+
+## Meeting 4 - 11/08/2025
+
+### Attendees  
+- **Product Owner:** David  
+- **Team Members:** Navheen, Krittapas  
+
+### Meeting Summary  
+
+We met with David to demo the updated frontend and course data enhancements. He was pleased with our progress and provided guidance on the next development priorities, focusing on backend integration, data formatting, and semantic search functionality.
+
+### Key Discussion Points  
+
+1️⃣ **Frontend Enhancements Demoed**  
+- Showed updated **course descriptions**, now enriched with content from the **"Aim," "Learning Outcomes," and "Indicative Content"** sections.  
+- Demonstrated the **search bar** integrated into the interface.  
+- Displayed a **navbar placeholder** for future support of multiple degree programs (e.g., BIT, BCA).
+
+2️⃣ **Next Backend Steps**  
+- David recommended we now ingest the course data into a **SQLite database** via the API.  
+- He also advised modifying the data schema to:  
+  - Replace academic levels (e.g., Level 4, Level 5) with **"Year 1," "Year 2,"** etc.  
+  - Add a new field indicating the **program name** (e.g., **Bachelor of IT**).  
+
+3️⃣ **Search Functionality Development**  
+- The next key feature is the **semantic search capability**.  
+- Use **Sentence Transformers** to convert course descriptions into **embeddings/vectors**.  
+- Integrate this with the **search bar** to allow users to input a course description from another university and receive **semantically relevant course matches**.  
+- David emphasized that completing this by the next meeting would represent **significant progress**.
+
+### Action Items  
+
+| Task | Assignee | Due Date | Status |
+|------|----------|----------|--------|
+| Ingest course data into a SQLite database | All Team Members | 18/08/2025 | In Progress |
+| Update data schema to include "Year" and "Programme Name" fields | All Team Members | 18/08/2025 | In Progress |
+| Implement semantic search using Sentence Transformers | All Team Members | 18/08/2025 | In Progress |
+| Integrate search functionality with frontend search bar | All Team Members | 18/08/2025 | In Progress |
+
+### Next Steps & Meeting Schedule  
+- **Next Meeting Date:** 18/08/2025  
+- **Next Meeting Agenda:**  
+  - Demo updated backend with database integration  
+  - Show semantic search results in the frontend  
+  - Test search functionality using external course descriptions  
+  - Discuss next steps for improving user interface and data expansion
