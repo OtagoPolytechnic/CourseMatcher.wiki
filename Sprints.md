@@ -39,3 +39,10 @@ Establish the foundation for the course-to-AI assistant application by setting u
 
 ---
 
+# Sprint Plan – Sprint 2  
+**Date:** 11/08/2025  
+**Sprint Duration:** 04/08/2025 – 17/08/2025  
+**Attendees:** Navheen, Krittapas  
+
+## Sprint Goal  
+Deliver a functional prototype of the course-to-AI assistant application with core features implemented, enabling the client to interact with the basic flow and provide early feedback.  
