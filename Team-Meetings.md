@@ -172,4 +172,6 @@ This meeting focused on presenting the completed prototype to the client, review
   - Finalize AI API choice based on results  
   - Discuss readiness for future deployment and user testing
 
+---
+
 
