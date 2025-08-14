@@ -141,7 +141,7 @@ SQLite is a lightweight, file-based relational database that requires no separat
 ### Why We Chose SQLite
 - **Zero configuration** — no separate database server required  
 - **Portable** — database file can be committed to version control for quick setup after cloning the repo  
-- **Lightweight** — ideal for small to medium datasets like our 43 BIT courses  
+- **Lightweight** — ideal for small to medium datasets like ours   
 - **Fast** for read-heavy operations such as our course search endpoint  
 - Fully supported by **Python’s built-in `sqlite3` module**  
 - **Easy transition path** — if needed, we can migrate to PostgreSQL later without major schema changes
