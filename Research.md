@@ -125,8 +125,6 @@ All team members engaged in independent exploration of new technologies not cove
 - Watching tutorials and reading guides  
 - Finalizing stack based ease of use, and long-term suitability
 
----
-
 ## Database Choice: SQLite
 
 ### Final Choice: SQLite  
