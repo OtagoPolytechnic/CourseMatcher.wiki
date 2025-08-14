@@ -116,7 +116,6 @@ Sentence Transformers provide state-of-the-art performance for semantic search a
 - https://vitejs.dev/guide/
 - https://render.com/docs/deploy-react
 ```
-
 ---
 
 ## Reflection on Self-Directed Learning
@@ -125,3 +124,30 @@ All team members engaged in independent exploration of new technologies not cove
 - Comparing multiple tools through documentation and benchmarks  
 - Watching tutorials and reading guides  
 - Finalizing stack based ease of use, and long-term suitability
+
+---
+
+## Database Choice: SQLite
+
+### Final Choice: SQLite  
+SQLite is a lightweight, file-based relational database that requires no separate server process. It stores all data in a single `.db` file, making it simple to set up and deploy with minimal configuration.
+
+### Alternatives Considered
+| Database   | Pros | Cons |
+|------------|------|------|
+| PostgreSQL | Scalable, robust, advanced features | Requires server setup, more complex to manage |
+| MySQL      | Widely used, good performance | Requires server process, heavier maintenance |
+
+### Why We Chose SQLite
+- **Zero configuration** — no separate database server required  
+- **Portable** — database file can be committed to version control for quick setup after cloning the repo  
+- **Lightweight** — ideal for small to medium datasets like our 43 BIT courses  
+- **Fast** for read-heavy operations such as our course search endpoint  
+- Fully supported by **Python’s built-in `sqlite3` module**  
+- **Easy transition path** — if needed, we can migrate to PostgreSQL later without major schema changes
+
+### Learning Resources
+- [SQLite Official Docs](https://www.sqlite.org/docs.html)  
+- [Python `sqlite3` Documentation](https://docs.python.org/3/library/sqlite3.html)  
+
+---
