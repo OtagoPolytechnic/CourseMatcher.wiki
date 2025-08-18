@@ -267,3 +267,40 @@ This meeting focused on refining backend and frontend development tasks for the 
   - Demo database integration with web app  
   - Showcase updated frontend improvements  
   - Present findings from Render hosting research
+
+---
+
+# Meeting 7 – 14/08/2025
+
+## Attendees  
+- **Team Members:** Navheen, Krittapas  
+
+## Meeting Summary  
+This meeting focused on continuing ongoing tasks from the previous sprint. Navheen progressed with sentence transforming and updating backend data, while Krittapas worked on Render hosting research and frontend UI improvements. The team aligned priorities to ensure backend and frontend development move forward smoothly.  
+
+## Key Discussion Points  
+
+### 1️⃣ Backend Sentence Transforming & Data Updates  
+- **Navheen** continued work on implementing sentence transforming features.  
+- Updated backend data structures to support new features and ensure better integration with the frontend.  
+
+### 2️⃣ Frontend UI & Render Hosting Research  
+- **Krittapas** continued research into Render for hosting deployment.  
+- Worked on improving the frontend UI for a more polished user experience, focusing on layout consistency and usability.  
+
+## Task Updates  
+
+| Task                                                        | Assignee    | Due Date   | Status        |
+|-------------------------------------------------------------|-------------|------------|---------------|
+| Continue sentence transforming implementation               | Navheen     | 25/08/2025 | In Progress   |
+| Update backend data integration                             | Navheen     | 25/08/2025 | In Progress   |
+| Research hosting setup on Render                            | Krittapas   | 25/08/2025 | In Progress   |
+| Implement frontend UI/UX improvements                       | Krittapas   | 25/08/2025 | In Progress   |
+
+## Next Steps & Meeting Schedule  
+
+- **Next Meeting Date:** 18/08/2025  
+- **Next Meeting Agenda:**  
+  - Review progress on sentence transforming and backend updates  
+  - Demo improvements in frontend UI  
+  - Share updates from Render hosting research  
