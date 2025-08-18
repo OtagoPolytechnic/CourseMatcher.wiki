@@ -292,10 +292,10 @@ This meeting focused on continuing ongoing tasks from the previous sprint. Navhe
 
 | Task                                                        | Assignee    | Due Date   | Status        |
 |-------------------------------------------------------------|-------------|------------|---------------|
-| Continue sentence transforming implementation               | Navheen     | 25/08/2025 | In Progress   |
-| Update backend data integration                             | Navheen     | 25/08/2025 | In Progress   |
+| Continue sentence transforming implementation               | Navheen     | 18/08/2025 | In Progress   |
+| Update backend data integration                             | Navheen     | 18/08/2025 | In Progress   |
 | Research hosting setup on Render                            | Krittapas   | 25/08/2025 | In Progress   |
-| Implement frontend UI/UX improvements                       | Krittapas   | 25/08/2025 | In Progress   |
+| Implement frontend UI/UX improvements                       | Krittapas   | 18/08/2025 | In Progress   |
 
 ## Next Steps & Meeting Schedule  
 
@@ -334,8 +334,8 @@ This meeting focused on assigning the next set of tasks for backend deployment a
 
 | Task                                                        | Assignee    | Due Date   | Status        |
 |-------------------------------------------------------------|-------------|------------|---------------|
-| Deploy backend/frontend to Render                           | Navheen     | 21/08/2025 | Not Started   |
-| Implement color-coded sentence transformer vectors          | Krittapas   | 21/08/2025 | Not Started   |
+| Deploy backend/frontend to Render                           | Navheen     | 25/08/2025 | Not Started   |
+| Implement color-coded sentence transformer vectors          | Krittapas   | 25/08/2025 | Not Started   |
 
 ## Next Steps & Meeting Schedule  
 
