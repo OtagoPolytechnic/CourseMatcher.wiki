@@ -45,4 +45,38 @@ Establish the foundation for the course-to-AI assistant application by setting u
 **Attendees:** Navheen, Krittapas  
 
 ## Sprint Goal  
-Deliver a functional prototype of the course-to-AI assistant application with core features implemented, enabling the client to interact with the basic flow and provide early feedback.  
+## Sprint Goal  
+Enhance the application by implementing sentence transformation features, refining backend data handling, improving frontend UI/UX, and deploying the system on Render for hosting.
+
+## What Went Well  
+
+- **Backend Progress:** Navheen successfully worked on sentence transforming and data updates, improving backend structure for future scalability.  
+- **Frontend Enhancements:** Krittapas delivered noticeable UI improvements, making navigation and layout more consistent and polished.  
+- **Hosting Research Completed:** Render was researched as a deployment option, providing clarity on pricing, setup, and suitability.  
+- **Task Continuity:** Clear handoff of responsibilities each week ensured no blockers between backend and frontend tasks.  
+- **Deployment Initiated:** Navheen began deployment of the system on Render, moving the project closer to live testing.  
+
+## What Could Be Improved  
+
+- **Timeline Management:** Some tasks stretched across multiple meetings (sentence transforming, hosting research) — setting smaller milestones could help.  
+- **Vector Visualization Planning:** The color-coded vector logic was only defined late in the sprint, leaving limited time for implementation.  
+- **Testing Coverage:** Limited focus on testing backend and frontend features before deployment.  
+
+## What To Try Next Time  
+
+- **Break Large Tasks into Milestones** (e.g., backend updates → API endpoint updates → integration testing).  
+- **Introduce Testing Early** to validate both backend and frontend changes before deployment.  
+- **Finalize Visualization Designs Earlier** so implementation doesn’t bottleneck near the sprint end.  
+
+## Sprint Outcome  
+
+| Deliverable                                      | Status        |
+|--------------------------------------------------|---------------|
+| Backend sentence transforming implemented        | ✅ Completed   |
+| Backend data updates for integration             | ✅ Completed   |
+| Frontend UI/UX improvements                      | ✅ Completed   |
+| Render hosting research                          | ✅ Completed   |
+| Initial deployment to Render                     | ✅ Completed   |
+| Color-coded sentence transformer vector logic    | ✅ Defined (Implementation In Progress) |
+
+---
