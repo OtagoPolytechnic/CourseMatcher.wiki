@@ -304,3 +304,43 @@ This meeting focused on continuing ongoing tasks from the previous sprint. Navhe
   - Review progress on sentence transforming and backend updates  
   - Demo improvements in frontend UI  
   - Share updates from Render hosting research  
+
+---
+
+# Meeting 8 – 18/08/2025
+
+## Attendees  
+- **Team Members:** Navheen, Krittapas  
+
+## Meeting Summary  
+This meeting focused on assigning the next set of tasks for backend deployment and feature enhancement. Navheen will begin deployment to Render, while Krittapas will work on implementing color-coded sentence transformer vectors.  
+
+## Key Discussion Points  
+
+### 1️⃣ Deployment to Render  
+- **Navheen** will handle deploying the backend and frontend to Render.  
+- Ensure that environment variables, database connections, and build configurations are properly set up.  
+- Verify that deployment supports smooth integration with the current development progress.  
+
+### 2️⃣ Color-Coded Sentence Transformer Vectors  
+- **Krittapas** will implement a color-coding system for sentence transformer vectors.  
+- **Color Rules:**  
+  - **Green** → vector score greater than `0.7`  
+  - **Orange** → vector score between `0.5` and `0.7`  
+  - **Red** → vector score below `0.5`  
+- Goal is to improve visualization and clarity of transformed sentences in the UI.  
+
+## Task Updates  
+
+| Task                                                        | Assignee    | Due Date   | Status        |
+|-------------------------------------------------------------|-------------|------------|---------------|
+| Deploy backend/frontend to Render                           | Navheen     | 21/08/2025 | Not Started   |
+| Implement color-coded sentence transformer vectors          | Krittapas   | 21/08/2025 | Not Started   |
+
+## Next Steps & Meeting Schedule  
+
+- **Next Meeting Date:** 21/08/2025  
+- **Next Meeting Agenda:**  
+  - Review successful deployment to Render  
+  - Demo color-coded sentence transformer vectors  
+
