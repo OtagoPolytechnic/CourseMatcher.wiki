@@ -45,7 +45,6 @@ Establish the foundation for the course-to-AI assistant application by setting u
 **Attendees:** Navheen, Krittapas  
 
 ## Sprint Goal  
-## Sprint Goal  
 Enhance the application by implementing sentence transformation features, refining backend data handling, improving frontend UI/UX, and deploying the system on Render for hosting.
 
 ## What Went Well  
