@@ -197,15 +197,9 @@ We reviewed the updated design plan for the search feature. David emphasized imp
 - Support **multi-query input** (newline/comma-separated).  
 - Group search results by **query title** (e.g., *Networking*, *Database*).  
 - Each group shows the **top 3 matches** with course details.  
-- Add a separate section for **Other relevant courses**.  
+- Add a separate section for **Other relevant courses**.    
 
-2️⃣ **Backend & Data Handling**  
-- Extend API to handle **multiple queries in one request**.  
-- Return grouped results per query with similarity **scores**.  
-- Deduplicate results across queries to avoid repetition.  
-- Keep schema updates from earlier meetings (Year, Programme Name fields).  
-
-3️⃣ **Semantic Search Behavior**  
+2️⃣ **Semantic Search Behavior**  
 - Continue with **Sentence Transformers embeddings**.  
 - For each query:  
   - Retrieve **top-k** matches.  
