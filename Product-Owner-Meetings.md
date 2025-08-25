@@ -211,12 +211,10 @@ We reviewed the updated design plan for the search feature. David emphasized imp
 
 | Task | Assignee | Due Date | Status |
 |------|----------|----------|--------|
-| Enlarge search bar & add "How to use" instructions | All Team Members | 08/09/2025 | In Progress |
-| Implement multi-query input in frontend | All Team Members | 08/09/2025 | In Progress |
-| Extend API for multi-query grouped results | All Team Members | 08/09/2025 | In Progress |
-| Implement grouping logic with Top 3 per query + Other results | All Team Members | 08/09/2025 | In Progress |
-| Maintain schema (Year, Programme Name) in responses | All Team Members | 08/09/2025 | Completed |
-| Optimize embeddings and similarity scoring | All Team Members | 08/09/2025 | In Progress |
+| Enlarge search bar & add "How to use" instructions | All Team Members | 01/09/2025 | In Progress |
+| Implement multi-query input in frontend | All Team Members | 01/09/2025 | In Progress |
+| Extend API for multi-query grouped results | All Team Members | 01/09/2025 | In Progress |
+| Implement grouping logic with Top 3 per query + Other results | All Team Members | 01/09/2025 | In Progress |
 
 ### Next Steps & Meeting Schedule  
 - **Next Meeting Date:** 01/09/2025  
