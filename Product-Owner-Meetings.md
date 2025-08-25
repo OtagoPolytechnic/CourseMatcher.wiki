@@ -179,3 +179,55 @@ We met with David to demo the updated frontend and course data enhancements. He 
   - Show semantic search results in the frontend  
   - Test search functionality using external course descriptions  
   - Discuss next steps for improving user interface and data expansion
+
+## Meeting 6 - 25/08/2025
+
+### Attendees  
+- **Product Owner:** David  
+- **Team Members:** Navheen, Krittapas  
+
+### Meeting Summary  
+We reviewed the updated design plan for the search feature. David emphasized improving the **user experience** by enlarging the search bar, adding usage instructions, and supporting multiple course queries in one search. He requested grouped search results, displaying the **top 3 matches per query** with a clear section title, and showing all other relevant courses separately.
+
+### Key Discussion Points  
+
+1️⃣ **Frontend UI Adjustments**  
+- Enlarge the **search bar** for better visibility.  
+- Add **"How to use" instructions** (explaining single/multiple queries).  
+- Support **multi-query input** (newline/comma-separated).  
+- Group search results by **query title** (e.g., *Networking*, *Database*).  
+- Each group shows the **top 3 matches** with course details.  
+- Add a separate section for **Other relevant courses**.  
+
+2️⃣ **Backend & Data Handling**  
+- Extend API to handle **multiple queries in one request**.  
+- Return grouped results per query with similarity **scores**.  
+- Deduplicate results across queries to avoid repetition.  
+- Keep schema updates from earlier meetings (Year, Programme Name fields).  
+
+3️⃣ **Semantic Search Behavior**  
+- Continue with **Sentence Transformers embeddings**.  
+- For each query:  
+  - Retrieve **top-k** matches.  
+  - Display **top 3 under the query title**.  
+  - Push remaining results into **Other relevant courses**.  
+- Show **key snippets or highlights** to clarify match relevance.  
+
+### Action Items  
+
+| Task | Assignee | Due Date | Status |
+|------|----------|----------|--------|
+| Enlarge search bar & add "How to use" instructions | All Team Members | 08/09/2025 | In Progress |
+| Implement multi-query input in frontend | All Team Members | 08/09/2025 | In Progress |
+| Extend API for multi-query grouped results | All Team Members | 08/09/2025 | In Progress |
+| Implement grouping logic with Top 3 per query + Other results | All Team Members | 08/09/2025 | In Progress |
+| Maintain schema (Year, Programme Name) in responses | All Team Members | 08/09/2025 | Completed |
+| Optimize embeddings and similarity scoring | All Team Members | 08/09/2025 | In Progress |
+
+### Next Steps & Meeting Schedule  
+- **Next Meeting Date:** 01/09/2025  
+- **Next Meeting Agenda:**  
+  - Demo enlarged search bar with instructions  
+  - Multi-query input test (e.g., *Networking*, *Database*)  
+  - Show grouped results (Top 3 per query + Other relevant courses)  
+  - Discuss ranking quality, snippets, and further UI polish  
