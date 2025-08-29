@@ -344,3 +344,40 @@ This meeting focused on assigning the next set of tasks for backend deployment a
   - Review successful deployment to Render  
   - Demo color-coded sentence transformer vectors  
 
+# Meeting 9 – 25/08/2025  
+
+## Attendees  
+- **Team Members:** Navheen, Krittapas  
+
+## Meeting Summary  
+This was a short catch-up call since Navheen was absent from class. Krittapas updated Navheen on David’s feedback and together they discussed the next sprint tasks. Navheen will focus on finalizing the deployment and making UI improvements, while Krittapas will work on new display formatting and expanding search functionality to support multiple queries.  
+
+## Key Discussion Points  
+
+### 1️⃣ Deployment & UI Improvements  
+- **Navheen** will finalize the **deployment of the live service app** this sprint.  
+- Additional **UI improvements** will be applied to the frontend based on David’s feedback.  
+- Ensure the deployed version reflects the latest schema and search enhancements.  
+
+### 2️⃣ Data Display & Multi-Query Search  
+- **Krittapas** will reformat the **search results display** into a **card-style layout**, with a separate heading for each set of results.  
+- Implement support for searching **multiple course descriptions in one query**, returning grouped results for clarity.  
+
+## Task Updates  
+
+| Task                                                        | Assignee    | Due Date   | Status        |
+|-------------------------------------------------------------|-------------|------------|---------------|
+| Finalize deployment of live service app to Render           | Navheen     | 01/09/2025 | Not Started   |
+| Apply UI improvements to frontend based on feedback         | Navheen     | 01/09/2025 | Not Started   |
+| Reformat results into card-style layout with headings       | Krittapas   | 01/09/2025 | Not Started   |
+| Implement multi-query search for course descriptions        | Krittapas   | 01/09/2025 | Not Started   |  
+
+## Next Steps & Meeting Schedule  
+
+- **Next Meeting Date:** 01/09/2025  
+- **Next Meeting Agenda:**  
+  - Demo live deployed app on Render  
+  - Show updated UI improvements  
+  - Review card-style results display  
+  - Test multi-query search functionality  
+
