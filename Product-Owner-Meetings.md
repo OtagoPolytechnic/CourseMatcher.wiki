@@ -180,11 +180,57 @@ We met with David to demo the updated frontend and course data enhancements. He 
   - Test search functionality using external course descriptions  
   - Discuss next steps for improving user interface and data expansion
 
-## Meeting 6 - 25/08/2025
+## Meeting 5 - 18/08/2025
 
 ### Attendees  
 - **Product Owner:** David  
 - **Team Members:** Navheen, Krittapas  
+
+### Meeting Summary  
+We demoed the completed **semantic search** (Sentence Transformers) integrated into the web app and confirmed the **data model updates** (Year + Programme Name). David was impressed with the ability to paste an external course description and see the **top 6 semantically closest matches**, which appeared **accurate and relevant**. He outlined visual scoring cues (colour coding) and asked us to **deploy a live version** (Render) as the next milestones.
+
+### Key Discussion Points  
+
+1️⃣ **Delivered Features**  
+- Implemented **Sentence Transformers** embeddings and server-side similarity search.  
+- Wired results to the **frontend search bar**, returning the **top 6** matches.  
+- Updated course data with **Year (e.g., Year 1/2/3)** and **Programme Name** (e.g., Bachelor of IT).
+
+2️⃣ **Demo Outcomes**  
+- Pasted a **third-party course description** into the search bar → displayed **top 6** strongest matches with similarity scores.  
+- David noted the results were **fairly accurate** and aligned with expectations.
+
+3️⃣ **Feedback & Next Steps**  
+- **Colour coding by score** (example thresholds):  
+  - **≥ 0.70** → Green (strong match)  
+  - **0.50–0.69** → Amber (partial match)  
+  - **< 0.50** → Red (weak match)  
+- **Deploy a live version**; we confirmed we’re **investigating Render** for hosting.  
+- Overall: **“On the right track”** and **“doing good.”**
+
+### Action Items  
+
+| Task | Assignee | Due Date | Status |
+|------|----------|----------|--------|
+| Add colour-coded badges/styles to search results by similarity threshold | All Team Members | 25/08/2025 | Not Started |
+| Expose similarity score in UI tooltip/label for transparency | All Team Members | 25/08/2025 | Not Started |
+| Prepare production build & **deploy on Render** (backend + frontend) | All Team Members | 25/08/2025 | In Progress |
+| Configure environment variables, persistent SQLite, and CORS for production | All Team Members | 25/08/2025 | In Progress |
+| Basic monitoring & logs (Render dashboard) post-deploy | All Team Members | 25/08/2025 | Not Started |
+
+### Next Steps & Meeting Schedule  
+- **Next Meeting Date:** 25/08/2025  
+- **Next Meeting Agenda:**  
+  - Demo colour-coded search results with thresholds  
+  - Show live deployment on Render  
+  - Quick accuracy spot-check using a few new external descriptions  
+  - Discuss UI polish and potential model/config tweaks 
+
+## Meeting 6 - 25/08/2025
+
+### Attendees  
+- **Product Owner:** David  
+- **Team Members:** Krittapas  
 
 ### Meeting Summary  
 We reviewed the updated design plan for the search feature. David emphasized improving the **user experience** by enlarging the search bar, adding usage instructions, and supporting multiple course queries in one search. He requested grouped search results, displaying the **top 3 matches per query** with a clear section title, and showing all other relevant courses separately.
