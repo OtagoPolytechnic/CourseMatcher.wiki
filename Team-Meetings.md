@@ -379,5 +379,5 @@ This was a short catch-up call since Navheen was absent from class. Krittapas up
   - Demo live deployed app on Render  
   - Show updated UI improvements  
   - Review card-style results display  
-  - Test multi-query search functionality  
+  - Test multi-query search functionality
 
