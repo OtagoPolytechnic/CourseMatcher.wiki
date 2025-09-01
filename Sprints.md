@@ -79,3 +79,44 @@ Enhance the application by implementing sentence transformation features, refini
 | Color-coded sentence transformer vector logic    | ✅ Defined (Implementation In Progress) |
 
 ---
+
+# Sprint Retrospective – Sprint 3  
+
+**Date:** 01/09/2025  
+**Sprint Duration:** 18/08/2025 – 31/08/2025  
+**Attendees:** Navheen, Krittapas  
+
+## Sprint Goal  
+Deliver deployment-ready functionality by completing live service deployment, improving the UI, and implementing search enhancements including multi-query support and color coding.  
+
+## What Went Well  
+
+- **Deployment Completed:** The application was successfully deployed to Render, making the service accessible for live testing.  
+- **UI Enhancements:** Feedback from David was applied, improving usability and clarity.  
+- **Multi-Query Search Implemented:** Users can now search multiple course descriptions in one query, with results grouped for better readability.  
+- **Color Coding Added:** Search results now include visual cues with color-coded sentence transformer vectors for improved clarity.  
+- **Strong Collaboration:** Clear division of tasks allowed Navheen to focus on deployment and UI while Krittapas worked on formatting and search improvements.  
+- **Board Management:** GitHub Projects board was effectively used to track tasks across Todo, In Progress, In Review, and Done.  
+
+## What Could Be Improved  
+
+- **UI Consistency:** Some of the color-coded indicators still rely on emoji; moving to styled UI elements will provide a more professional look.  
+- **Review Bottleneck:** Multi-query search is still in review, so earlier testing and PR reviews could help avoid delays.  
+- **Homepage & Navigation:** The current homepage is minimal; a more engaging landing page will be needed in the next sprint.  
+
+## What To Try Next Time  
+
+- **Introduce Styled Components or Tailwind Enhancements** for clearer UI consistency (replacing emojis with styled indicators).  
+- **Increase Frequency of Code Reviews** to reduce backlog in the "In Review" stage.  
+- **Add a New Homepage** that introduces the app’s features more clearly to first-time users.  
+
+## Sprint Outcome  
+
+| Deliverable                                   | Status        |
+|-----------------------------------------------|---------------|
+| Research deployment using Render              | ✅ Completed   |
+| Deploy application to Render                  | ✅ Completed   |
+| Implement color-coded sentence transformer    | ✅ Completed   |
+| Implement color-coded logic                   | ✅ Completed   |
+| Multi-query search implementation             | ✅ Completed   |
+
