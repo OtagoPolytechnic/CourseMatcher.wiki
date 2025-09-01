@@ -344,6 +344,8 @@ This meeting focused on assigning the next set of tasks for backend deployment a
   - Review successful deployment to Render  
   - Demo color-coded sentence transformer vectors  
 
+---
+
 # Meeting 9 – 25/08/2025  
 
 ## Attendees  
@@ -381,3 +383,40 @@ This was a short catch-up call since Navheen was absent from class. Krittapas up
   - Review card-style results display  
   - Test multi-query search functionality
 
+---
+
+# Meeting 10 – 01/09/2025  
+
+## Attendees  
+- **Team Members:** Navheen, Krittapas  
+
+## Meeting Summary  
+The team reviewed the progress since the last meeting. Navheen successfully completed the deployment tasks and applied the UI improvements, while Krittapas implemented the new card-style results display and multi-query search support. For the next sprint, Navheen will focus on creating a **new home page** for the Courses Matcher, and Krittapas will work on improving **color coding** (switching from plain emoji indicators to styled elements) and enhancing the **Bachelor IT pages styling**.  
+
+## Key Discussion Points  
+
+### 1️⃣ New Home Page for Courses Matcher  
+- **Navheen** will design and build a **new home page** for the app.  
+- Ensure it highlights the key features (search, multi-query, results layout).  
+- Aim to make the home page more engaging and user-friendly.  
+
+### 2️⃣ Styling & Color Coding Enhancements  
+- **Krittapas** will update the **color-coded indicators** to be more visually clear.  
+  - Replace plain emoji with styled UI elements for consistency.  
+- Add **styling improvements** to the **Bachelor IT pages** for a more polished look.  
+
+## Task Updates  
+
+| Task                                                        | Assignee    | Due Date   | Status        |
+|-------------------------------------------------------------|-------------|------------|---------------|  
+| Create new home page for Courses Matcher                    | Navheen     | 08/09/2025 | Not Started   |  
+| Improve color-coded indicators (emoji → styled elements)    | Krittapas   | 08/09/2025 | Not Started   |  
+| Add styling improvements to Bachelor IT pages               | Krittapas   | 08/09/2025 | Not Started   |  
+
+## Next Steps & Meeting Schedule  
+
+- **Next Meeting Date:** 04/09/2025  
+- **Next Meeting Agenda:**  
+  - Demo the new Courses Matcher home page  
+  - Show updated color-coded indicators  
+  - Review styling enhancements on Bachelor IT pages  
