@@ -269,3 +269,55 @@ We reviewed the updated design plan for the search feature. David emphasized imp
   - Multi-query input test (e.g., *Networking*, *Database*)  
   - Show grouped results (Top 3 per query + Other relevant courses)  
   - Discuss ranking quality, snippets, and further UI polish  
+
+## Meeting 7 - 01/09/2025  
+
+### Attendees  
+- **Product Owner:** David  
+- **Team Members:** Krittapas  
+
+### Meeting Summary  
+We successfully demoed the **multi-query input feature** to David, and he was very pleased with the outcome. Multiple course queries can now be searched at once, and the results are neatly grouped under clearly labeled headers (e.g., *Programming*). Additionally, the project has been **deployed live on Render**, allowing David to test the functionality in a production environment. He provided positive feedback and outlined the next steps for enhancing the app’s usability, UI, and hosting reliability.  
+
+### Key Discussion Points  
+
+1️⃣ **Multi-Query Search Implementation**  
+- Multi-query input now fully functional and demonstrated.  
+- Results grouped by **query header** (e.g., "Programming").  
+- Top matches are easy to distinguish, improving clarity.  
+
+2️⃣ **Deployment to Render**  
+- Project successfully deployed to **live site** on Render.  
+- Currently running on the **free plan** with 15-minute idle restart limitation.  
+
+3️⃣ **UI and Home Page Improvements**  
+- Current setup uses BIT courses page as home.  
+- Need to create a **dedicated Home Page** with:  
+  - Usage instructions.  
+  - Enlarged search bar.  
+  - Links to navigate to course-specific pages.  
+
+4️⃣ **Render Pricing & Premium Upgrade**  
+- Explore **Render premium plan** options.  
+- Goal: ensure site is **always up** without idle-time restarts.  
+
+5️⃣ **Search Results Visualization**  
+- Current relevance indicators use simple **red/green/yellow emojis**.  
+- Need more **distinctive visual cues** (e.g., styled highlights, color-coded badges, or progress bars) to improve readability and emphasis.  
+
+### Action Items  
+
+| Task | Assignee | Due Date | Status |
+|------|----------|----------|--------|
+| Create a **dedicated Home Page** with instructions & navigation links | All Team Members | 08/09/2025 | Not Started |
+| Enlarge search bar further on the Home Page | All Team Members | 08/09/2025 | Not Started |
+| Research **Render premium pricing** and feasibility | All Team Members | 08/09/2025 | Not Started |
+| Enhance **visualization of match relevance** beyond emojis | All Team Members | 08/09/2025 | Not Started |
+
+### Next Steps & Meeting Schedule  
+- **Next Meeting Date:** 08/09/2025  
+- **Next Meeting Agenda:**  
+  - Review and demo new Home Page design.  
+  - Show enhanced search bar and usage instructions.  
+  - Discuss Render pricing options and possible upgrade.  
+  - Demo improved match visualization system.  
