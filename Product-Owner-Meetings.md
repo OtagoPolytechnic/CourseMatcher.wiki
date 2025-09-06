@@ -331,7 +331,7 @@ We successfully demoed the **multi-query input feature** to David, and he was ve
 ### Meeting Summary  
 This session was a **mid-semester performance review and catch-up** with David, where he met with both of us one-on-one to reflect on both the project progress and our individual contributions. David shared that he is very happy with the overall **direction of the project** and emphasized that our work so far has been both valuable and aligned with expectations. He praised our **professionalism, attitude, and work ethic**, noting that he has no concerns from his end regarding our performance or progress.  
 
-During the check-in, David also asked us about how we work together as a team. We both highlighted that our **team collaboration is smooth and effective**, with no issues in communication, workload distribution, or problem-solving. He was pleased to hear this and reinforced the importance of maintaining this level of teamwork throughout the remainder of the project.  
+During the check-in, David also asked us about how we work together as a team. We both highlighted that our team collaboration is smooth and effective, with no issues in communication, workload distribution, or problem-solving. He was pleased to hear this and reinforced the importance of maintaining this level of teamwork throughout the remainder of the project.  
 
 Overall, David expressed that he is **impressed and satisfied** with both the state of the project and our individual performance. His feedback was entirely positive, and he encouraged us to continue building on the strong momentum we have established.  
 
