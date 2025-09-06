@@ -274,7 +274,7 @@ We reviewed the updated design plan for the search feature. David emphasized imp
 
 ### Attendees  
 - **Product Owner:** David  
-- **Team Members:** Krittapas  
+- **Team Members:** Navheen, Krittapas  
 
 ### Meeting Summary  
 We successfully demoed the **multi-query input feature** to David, and he was very pleased with the outcome. Multiple course queries can now be searched at once, and the results are neatly grouped under clearly labeled headers (e.g., *Programming*). Additionally, the project has been **deployed live on Render**, allowing David to test the functionality in a production environment. He provided positive feedback and outlined the next steps for enhancing the app’s usability, UI, and hosting reliability.  
