@@ -333,5 +333,45 @@ This session was a mid-semester performance review and catch-up with David, wher
 
 During the check-in, David also asked us about how we work together as a team. We both highlighted that our team collaboration is smooth and effective, with no issues in communication, workload distribution, or problem-solving. He was pleased to hear this and reinforced the importance of maintaining this level of teamwork throughout the remainder of the project.  
 
-Overall, David expressed that he is impressed and satisfied with both the state of the project and our individual performance. His feedback was entirely positive, and he encouraged us to continue building on the strong momentum we have established.  
+Overall, David expressed that he is impressed and satisfied with both the state of the project and our individual performance. His feedback was entirely positive, and he encouraged us to continue building on the strong momentum we have established.
+
+## Meeting 9 - 08/09/2025
+
+### Attendees  
+- **Product Owner:** David  
+- **Team Members:** Navheen, Krittapas  
+
+### Meeting Summary  
+We met with David to demo the newly developed **Home (Landing) Page**, and he was very happy with how it looked and functioned. He particularly liked the **color-coded match results**, which now use **badges and a progress bar**, providing clearer visual emphasis. However, while testing the Home Page, David encountered a few usability bugs and shared suggestions for improvement, which we plan to address this week.
+
+### Key Discussion Points  
+
+1️⃣ **Home Page Demo & Feedback**  
+- Successfully demoed the **dedicated Home Page**.  
+- David appreciated the layout and design.  
+- Title placement should be **moved slightly upwards** for better visual balance.  
+
+2️⃣ **Search Results Visualization**  
+- Color-coded results now use **styled badges and progress bars** instead of emojis.  
+- Feedback was positive — clearer and more professional-looking.  
+
+3️⃣ **Usability Bugs Identified**  
+- **Cannot enter new lines** in the search bar, making it hard to input multiple course descriptions properly.  
+- **Manual resizing** of the text box causes it to **overlap with the bottom navbar**, making it difficult to access the search button.  
+
+### Action Items  
+
+| Task | Assignee | Due Date | Status |
+|------|----------|----------|--------|
+| Fix search bar to support **multi-line input** | All Team Members | 08/09/2025 | Not Started |
+| Adjust **Home Page title positioning** (move upward slightly) | All Team Members | 08/09/2025 | Not Started |
+| Resolve **search bar overlap bug** when textbox is resized | All Team Members | 08/09/2025 | Not Started |
+
+### Next Steps & Meeting Schedule  
+- **Next Meeting Date:** 15/09/2025  
+- **Next Meeting Agenda:**  
+  - Demo fixes to search bar input and layout bugs.  
+  - Finalize Home Page design updates.  
+  - Review deployment stability and Render premium plan research.
+  
 
