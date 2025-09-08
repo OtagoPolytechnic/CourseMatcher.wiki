@@ -461,4 +461,37 @@ The team updated each other on the progress of assigned tasks from the last meet
 
 ---
 
-# Meeting 12 - 8/09/2025  
+# Meeting 12 – 08/09/2025  
+
+## Attendees  
+- **Team Members:** Navheen, Krittapas  
+
+## Meeting Summary  
+The team reviewed progress and identified the next set of tasks. Navheen will focus on **fixing the homepage UI layout**, addressing design consistency and usability improvements. Meanwhile, Krittapas will handle the **search bar bug issue**, specifically resolving the problems where **Shift+Enter does not create a new line** and the **space bar does not work when typing characters**.  
+
+## Key Discussion Points  
+
+### 1️⃣ Homepage UI Layout Fixes  
+- **Navheen** will refine the homepage layout.  
+- Ensure elements are aligned properly and responsive.  
+- Improve overall user experience by polishing spacing and layout consistency.  
+
+### 2️⃣ Search Bar Bug Fixes  
+- **Krittapas** will fix issues with the search bar:  
+  - **Shift+Enter** should create a new line inside the input.  
+  - **Space bar** should work correctly when typing characters.  
+- Ensure smooth input handling for multi-line and spaced queries.  
+
+## Task Updates  
+
+| Task                                                        | Assignee    | Due Date   | Status        |  
+|-------------------------------------------------------------|-------------|------------|---------------|  
+| Fix homepage UI layout                                      | Navheen     | 15/09/2025 | Not Started   |  
+| Resolve search bar bug (Shift+Enter, Space bar issues)      | Krittapas   | 15/09/2025 | Not Started   |  
+
+## Next Steps & Meeting Schedule  
+
+- **Next Meeting Date:** 11/09/2025  
+- **Next Meeting Agenda:**  
+  - Demo fixed homepage UI layout  
+  - Test search bar functionality (Shift+Enter and space bar)  
