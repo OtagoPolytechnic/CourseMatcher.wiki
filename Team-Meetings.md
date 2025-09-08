@@ -458,3 +458,7 @@ The team updated each other on the progress of assigned tasks from the last meet
   - Demo fully functional Courses Matcher home page  
   - Review final styled color-coded indicators  
   - Walkthrough of polished Bachelor IT pages  
+
+---
+
+# Meeting 12 - 8/09/2025  
