@@ -420,3 +420,41 @@ The team reviewed the progress since the last meeting. Navheen successfully comp
   - Demo the new Courses Matcher home page  
   - Show updated color-coded indicators  
   - Review styling enhancements on Bachelor IT pages  
+
+---
+
+# Meeting 11 – 04/09/2025  
+
+## Attendees  
+- **Team Members:** Navheen, Krittapas  
+
+## Meeting Summary  
+The team updated each other on the progress of assigned tasks from the last meeting. Navheen started working on the **new home page** for the Courses Matcher, while Krittapas made progress on both the **color coding improvements** and the **Bachelor IT pages styling**. Both members shared early results and discussed refinements to complete the tasks by the next meeting.  
+
+## Key Discussion Points  
+
+### 1️⃣ Courses Matcher – New Home Page  
+- **Navheen** has begun implementing the layout for the new home page.  
+- Initial design highlights the key features (search bar, multi-query option, and results layout preview).  
+- Next step: refine the UI to be more interactive and add some engaging visuals.  
+
+### 2️⃣ Styling & Color Coding Enhancements  
+- **Krittapas** has updated the **color-coded indicators**, replacing emojis with styled UI elements.  
+- Early testing shows improved clarity and consistency across pages.  
+- Progress also made on **Bachelor IT pages styling**: typography and layout adjustments already applied, further polishing needed.  
+
+## Task Updates  
+
+| Task                                                        | Assignee    | Due Date   | Status        |  
+|-------------------------------------------------------------|-------------|------------|---------------|  
+| Create new home page for Courses Matcher                    | Navheen     | 08/09/2025 | In Progress   |  
+| Improve color-coded indicators (emoji → styled elements)    | Krittapas   | 08/09/2025 | In Progress   |  
+| Add styling improvements to Bachelor IT pages               | Krittapas   | 08/09/2025 | In Progress   |  
+
+## Next Steps & Meeting Schedule  
+
+- **Next Meeting Date:** 08/09/2025  
+- **Next Meeting Agenda:**  
+  - Demo fully functional Courses Matcher home page  
+  - Review final styled color-coded indicators  
+  - Walkthrough of polished Bachelor IT pages  
