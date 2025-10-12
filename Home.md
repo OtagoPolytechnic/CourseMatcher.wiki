@@ -2,7 +2,7 @@
 
 Welcome to the CourseMatcher Project Wiki.  
 
-This documentation provides an overview of our project’s technical, procedural, and collaborative work — from coding standards and code reviews to research decisions and documentation for the file structure within the codebase. The latter will provide useful insight for future development teams as it includes resource links to official documentations for the technologies used, implementation justifications and explanations for the current file structure in the project.   
+This documentation provides an overview of our project’s technical, procedural, and collaborative work - from coding standards and code reviews to research decisions and documentation for the file structure within the codebase. The latter will provide useful insight for future development teams as it includes resource links to official documentations for the technologies used, implementation justifications and explanations for the current file structure in the project.   
 
 Each section below links to detailed subpages and guidelines.
 
