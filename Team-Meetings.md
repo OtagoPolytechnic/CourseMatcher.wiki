@@ -507,8 +507,6 @@ The team reviewed progress and identified the next set of tasks. Navheen will fo
 The team focused on documenting all tools, technologies, and project files to ensure better understanding, maintainability, and transparency of the system structure.  
 Each project file was reviewed and described based on its purpose and functionality. Additionally, the latest version of the Course Comparison Web Application was successfully **deployed on Render** for demonstration and testing purposes.
 
----
-
 ## Key Discussion Points
 
 ### 1️⃣ Documentation of Tools Used
@@ -516,19 +514,13 @@ Each project file was reviewed and described based on its purpose and functional
 - Each tool entry includes its purpose and contribution to the system.  
 - Ensures that future contributors can easily understand the setup and maintain the project.
 
----
-
 ### 2️⃣ File Descriptions
 Each file in the project was reviewed and given a short description of its function
-
----
 
 ### 3️⃣ Application Deployment
 - The **latest version of the application** is planned to be **deployed on Render**.  
 - Deployment setup is in progress — configuration files and environment variables are being reviewed.  
 - The team aims to complete deployment and perform live testing before the next meeting.  
-
----
 
 ## Task Updates
 
@@ -536,8 +528,6 @@ Each file in the project was reviewed and given a short description of its funct
 |-------------------------------------------------------|-----------|------------|---------------|
 | Document tools and deploy the app on Render           | Navheen   | 13/10/2025 | In Progress   |
 | Document the project file structure                   | Krittapas | 13/10/2025 | In Progress   |
-
----
 
 ## Next Steps & Meeting Schedule
 - **Next Meeting Date:** 09/10/2025  
@@ -553,14 +543,10 @@ Each file in the project was reviewed and given a short description of its funct
 ## Attendees
 - **Team Members:** Navheen, Krittapas  
 
----
-
 ## Meeting Summary
 This meeting was a **general progress discussion** where both members reviewed the current status of the project and their assigned tasks.  
 The team focused on documentation progress, deployment updates, and overall readiness for the next milestone.  
 The **latest version of the Course Comparison Web Application** has been successfully **deployed on Render**, allowing the team to perform live testing and gather feedback.
-
----
 
 ## Key Discussion Points
 
@@ -569,14 +555,10 @@ The **latest version of the Course Comparison Web Application** has been success
 - **Krittapas** continued working on finalizing the project file structure documentation and ensuring each file has a clear description.  
 - Both confirmed that the Render deployment is functional and stable.  
 
----
-
 ### 2️⃣ General Discussion
 - Discussed how the deployment performs on Render and identified minor configuration areas to review before final submission.  
 - Emphasized completing documentation to ensure clarity and ease of maintenance.  
 - Planned internal testing to verify all core features before the next milestone.   
-
----
 
 ## Task Updates
 
@@ -584,8 +566,6 @@ The **latest version of the Course Comparison Web Application** has been success
 |-----------------------------------------------------------|-----------|------------|---------------|
 | Finalize tool documentation and deploy the latest version on Render | Navheen   | 13/10/2025 | In Progress   |
 | Finalize project file structure documentation              | Krittapas | 13/10/2025 | In Progress   |
-
----
 
 ## Next Steps & Meeting Schedule
 - **Next Meeting Date:** 13/10/2025  
@@ -631,4 +611,4 @@ The team reviewed progress and discussed backend and search functionality improv
   - Test search functionality using double-quoted course descriptions  
   - Verify correct display of result titles and highest match paper
 
-
+---
