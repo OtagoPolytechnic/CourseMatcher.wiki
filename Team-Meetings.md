@@ -495,3 +495,45 @@ The team reviewed progress and identified the next set of tasks. Navheen will fo
 - **Next Meeting Agenda:**  
   - Demo fixed homepage UI layout  
   - Test search bar functionality (Shift+Enter and space bar)  
+
+
+
+
+
+# Meeting 15 – 13/10/2025
+
+## Attendees
+- **Team Members:** Navheen, Krittapas
+
+## Meeting Summary
+The team reviewed progress and discussed backend and search functionality improvements. Navheen will focus on **fixing the backend data format** to ensure sentence-structured output for better data clarity and usability. Meanwhile, Krittapas will enhance the **search bar feature**, implementing double-quote detection to accurately identify and compare course descriptions in the database.
+
+## Key Discussion Points
+
+### 1️⃣ Backend Data Format Fixes
+- **Navheen** will restructure backend data to follow a clear sentence-based format.  
+- Ensure that outputs are grammatically correct and human-readable.  
+- Improve data consistency for better integration with AI search and comparison functions.
+
+### 2️⃣ Search Bar Enhancements
+- **Krittapas** will implement logic to detect course descriptions enclosed in **double quotes (" ")**.  
+- The system should compare the quoted sentence with existing **course descriptions** in the database.  
+- Update the display logic:  
+  - Show the **result title** that matches what the user entered in the search bar.  
+  - If the user does **not** enter a title, the system should compare and display the **paper with the highest match score**.
+
+## Task Updates
+
+| Task                                                                                              | Assignee    | Due Date   | Status        |
+|---------------------------------------------------------------------------------------------------|-------------|------------|---------------|
+| Fix backend data format using sentence-structured output                                          | Navheen     | 20/10/2025 | Not Started   |
+| Implement search bar enhancement (double quote detection, display title logic)                    | Krittapas   | 20/10/2025 | Not Started   |
+
+## Next Steps & Meeting Schedule
+- **Next Meeting Date:** 16/10/2025  
+- **Next Meeting Agenda:**  
+  - Demo of updated backend data format (sentence-structured output)  
+  - Test search functionality using double-quoted course descriptions  
+  - Verify correct display of result titles and highest match paper
+
+
