@@ -496,9 +496,104 @@ The team reviewed progress and identified the next set of tasks. Navheen will fo
   - Demo fixed homepage UI layout  
   - Test search bar functionality (Shift+Enter and space bar)  
 
+---
 
+# Meeting 13 – 06/10/2025
 
+## Attendees
+- **Team Members:** Navheen, Krittapas
 
+## Meeting Summary
+The team focused on documenting all tools, technologies, and project files to ensure better understanding, maintainability, and transparency of the system structure.  
+Each project file was reviewed and described based on its purpose and functionality. Additionally, the latest version of the Course Comparison Web Application was successfully **deployed on Render** for demonstration and testing purposes.
+
+---
+
+## Key Discussion Points
+
+### 1️⃣ Documentation of Tools Used
+- Documented all major tools and frameworks used in the project.  
+- Each tool entry includes its purpose and contribution to the system.  
+- Ensures that future contributors can easily understand the setup and maintain the project.
+
+---
+
+### 2️⃣ File Descriptions
+Each file in the project was reviewed and given a short description of its function
+
+---
+
+### 3️⃣ Application Deployment
+- The **latest version of the application** is planned to be **deployed on Render**.  
+- Deployment setup is in progress — configuration files and environment variables are being reviewed.  
+- The team aims to complete deployment and perform live testing before the next meeting.  
+
+---
+
+## Task Updates
+
+| Task                                                  | Assignee  | Due Date   | Status        |
+|-------------------------------------------------------|-----------|------------|---------------|
+| Document tools and deploy the app on Render           | Navheen   | 13/10/2025 | In Progress   |
+| Document the project file structure                   | Krittapas | 13/10/2025 | In Progress   |
+
+---
+
+## Next Steps & Meeting Schedule
+- **Next Meeting Date:** 09/10/2025  
+- **Next Meeting Agenda:**  
+  - Review feedback from Render demo deployment  
+  - Identify UI and functionality improvements based on testing results  
+  - Plan the next phase of feature integration and backend refinement
+
+---
+
+# Meeting 14 – 09/10/2025
+
+## Attendees
+- **Team Members:** Navheen, Krittapas  
+
+---
+
+## Meeting Summary
+This meeting was a **general progress discussion** where both members reviewed the current status of the project and their assigned tasks.  
+The team focused on documentation progress, deployment updates, and overall readiness for the next milestone.  
+The **latest version of the Course Comparison Web Application** has been successfully **deployed on Render**, allowing the team to perform live testing and gather feedback.
+
+---
+
+## Key Discussion Points
+
+### 1️⃣ Progress Review
+- **Navheen** finalized the documentation of tools and successfully deployed the latest version of the application on Render for testing and demonstration.  
+- **Krittapas** continued working on finalizing the project file structure documentation and ensuring each file has a clear description.  
+- Both confirmed that the Render deployment is functional and stable.  
+
+---
+
+### 2️⃣ General Discussion
+- Discussed how the deployment performs on Render and identified minor configuration areas to review before final submission.  
+- Emphasized completing documentation to ensure clarity and ease of maintenance.  
+- Planned internal testing to verify all core features before the next milestone.   
+
+---
+
+## Task Updates
+
+| Task                                                      | Assignee  | Due Date   | Status        |
+|-----------------------------------------------------------|-----------|------------|---------------|
+| Finalize tool documentation and deploy the latest version on Render | Navheen   | 13/10/2025 | In Progress   |
+| Finalize project file structure documentation              | Krittapas | 13/10/2025 | In Progress   |
+
+---
+
+## Next Steps & Meeting Schedule
+- **Next Meeting Date:** 13/10/2025  
+- **Next Meeting Agenda:**  
+  - Review documentation and deployment progress  
+  - Perform final application testing on Render  
+
+---
 
 # Meeting 15 – 13/10/2025
 
