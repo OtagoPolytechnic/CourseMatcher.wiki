@@ -417,3 +417,56 @@ We met with David today after returning from the **mid-semester break**. He revi
   - Review progress on documentation updates.  
   - Finalize README and Wiki structure.  
   - Prepare checklist for project submission and handover readiness.
+
+## Meeting 11 - 13/10/2025
+
+### Attendees  
+- **Product Owner:** David  
+- **Team Members:** Navheen, Krittapas  
+
+### Meeting Summary  
+We met with David today to review the **updated documentation** for our repository and demonstrate the latest bug fixes. He was pleased with the progress and the improvements made since the last meeting. David suggested that we now focus on adding a **file structure documentation** section to make it easier for the next development team to understand and navigate the project.  
+
+During testing, we also identified a few remaining **functional issues** in the live service app related to data display when handling multiple blank lines in input. Additionally, David proposed enhancing our backend parsing logic to produce a **more structured output format**, as this would improve readability and reliability of the results.  
+
+### Key Discussion Points  
+
+1️⃣ **Repository Documentation Review**  
+- Demonstrated the updated **README** and **Wiki documentation**.  
+- David approved the improvements and recommended adding **file structure documentation** to guide future developers.  
+- Emphasized maintaining clarity in explaining file roles and data flow between backend and frontend.
+
+2️⃣ **Bug Fix Review and Verification**  
+- Confirmed that previously reported UI issues were fixed:
+  - **Line breaks** in the search input now work correctly.  
+  - **Search button overlap** issue with the bottom bar has been resolved.  
+- Conducted live testing of the deployed service to validate fixes.  
+
+3️⃣ **New Bug Identified (Data Display Issue)**  
+- Found that entering text with **multiple blank lines** causes **incorrect category results** to appear.  
+- The parsing function is treating extra line breaks as separate queries, leading to inaccurate output.  
+- Needs to be fixed to ensure only valid queries are processed.
+
+4️⃣ **Backend Parsing Improvement**  
+- David suggested converting the current **JSON parsing method** to a **structured data output format**.  
+- This would improve result consistency and simplify debugging.  
+- Plan to refactor the parsing schema function accordingly.
+
+5️⃣ **Project Completion Outlook**  
+- David noted that once these fixes and documentation improvements are completed, the project will be **ready for final submission**.
+
+### Action Items  
+
+| Task | Assignee | Due Date | Status |
+|------|-----------|----------|--------|
+| Add **File Structure Documentation** section to Wiki | All Team Members | 20/10/2025 | Not Started |
+| Fix **multi-line input bug** causing incorrect multiple category results | Navheen & Krittapas | 20/10/2025 | In Progress |
+| Refactor **backend parsing** to produce structured data output | Navheen | 20/10/2025 | Not Started |
+| Verify all fixes and perform final **end-to-end testing** | All Team Members | 20/10/2025 | Not Started |
+
+### Next Steps & Meeting Schedule  
+- **Next Meeting Date:** 20/10/2025  
+- **Next Meeting Agenda:**  
+  - Demo fixed data parsing and input handling.  
+  - Review newly added file structure documentation.  
+  - Conduct final testing and confirm project readiness for submission.
