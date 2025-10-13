@@ -374,4 +374,46 @@ We met with David to demo the newly developed **Home (Landing) Page**, and he wa
   - Finalize Home Page design updates.  
   - Review deployment stability and Render premium plan research.
   
+## Meeting 10 - 06/10/2025
 
+### Attendees  
+- **Product Owner:** David  
+- **Team Members:** Navheen, Krittapas  
+
+### Meeting Summary  
+We met with David today after returning from the **mid-semester break**. He reviewed the current state of our project and mentioned that since we are nearing completion, it is now an appropriate time to start focusing on the **documentation aspects** of the project. This involves updating existing documentation and preparing new materials to help the **next team** understand and maintain the system effectively.  
+
+### Key Discussion Points  
+
+1️⃣ **Transition to Documentation Phase**  
+- David emphasized that the project is close to completion and should now shift focus toward **comprehensive documentation**.  
+- Documentation will ensure a **smooth handover** to the next group continuing development in the next semester.  
+
+2️⃣ **README File Updates**  
+- The **README** should include clear setup and installation instructions.  
+- It must explain **how to run the backend (FastAPI)** and **frontend (React)** components, including environment variables and dependencies.  
+
+3️⃣ **Wiki and Codebase Documentation**  
+- Add explanations within the **Wiki** for major files and folders in the codebase.  
+- Provide **code comments** for complex logic and integrations (e.g., GPT model usage, Sentence Transformer matching).  
+- Include **links to relevant learning resources and documentation** for each technology used (React, FastAPI, Render, SQLite, etc.).  
+
+4️⃣ **Knowledge Transfer Preparation**  
+- The goal is to make the project **easy to understand and extend** for future teams.  
+- Clear documentation will help new developers **deploy, test, and contribute** confidently without external assistance.
+
+### Action Items  
+
+| Task | Assignee | Due Date | Status |
+|------|-----------|----------|--------|
+| Update **README.md** with project setup, installation, and run instructions | Navheen & Krittapas | 20/10/2025 | Not Started |
+| Add **Wiki pages** explaining main files, technologies, and system architecture | All Team Members | 20/10/2025 | Not Started |
+| Review and enhance **code comments** for clarity and maintainability | All Team Members | 20/10/2025 | Not Started |
+| Compile **learning resources and links** in the Wiki | Krittapas | 20/10/2025 | Not Started |
+
+### Next Steps & Meeting Schedule  
+- **Next Meeting Date:** 13/10/2025  
+- **Next Meeting Agenda:**  
+  - Review progress on documentation updates.  
+  - Finalize README and Wiki structure.  
+  - Prepare checklist for project submission and handover readiness.
