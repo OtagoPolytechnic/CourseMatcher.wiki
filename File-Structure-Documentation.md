@@ -1,3 +1,12 @@
+## Workflow 
+
+The recommended workflow for this project is:
+
+main → staging-2 → example-branch
+
+The original staging branch is obsolete, any new branches should be made from staging-2 then pushed back into staging-2 and from staging-2 to main. The 
+staging-2 and main branches are caught up with each other except for the readme file which is different in main. A new staging branch can be created from main to continue development or simply update the readme file in staging-2 to avoid merge conflicts. 
+
 ## Backend 
 
 ### **main.py**
