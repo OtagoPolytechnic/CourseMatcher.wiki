@@ -49,6 +49,17 @@ Initializes and populates the SQLite database with course data and embeddings.
 
 ---
 
+### **requirements.txt**
+**Purpose:**  
+Lists Python dependencies for the backend.
+
+**Use:**  
+- Install backend environment in the project root with:
+  ```bash
+  ./setup.bat
+- This automatically reads Python dependencies from the requirements.txt file.
+---
+
 ### **app/data/BIT.db**
 **Purpose:**  
 SQLite database used by the backend to store courses and their vector embeddings.
