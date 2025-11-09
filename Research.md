@@ -105,19 +105,6 @@ Sentence Transformers provide state-of-the-art performance for semantic search a
 
 ---
 
-## References
-
-```
-- https://fastapi.tiangolo.com/
-- https://render.com/docs/deploy-fastapi
-- https://reactjs.org/docs/getting-started.html
-- https://sbert.net/
-- https://huggingface.co/sentence-transformers
-- https://vitejs.dev/guide/
-- https://render.com/docs/deploy-react
-```
----
-
 ## Reflection on Self-Directed Learning
 
 All team members engaged in independent exploration of new technologies not covered in class (e.g., FastAPI). The decision process included:
@@ -149,3 +136,78 @@ SQLite is a lightweight, file-based relational database that requires no separat
 - [Python `sqlite3` Documentation](https://docs.python.org/3/library/sqlite3.html)  
 
 ---
+
+### Language Model: GPT-4o-mini  
+
+#### Final Choice: GPT-4o-mini  
+**GPT-4o-mini** is a compact, cost-efficient variant of OpenAI’s GPT-4 model optimized for structured reasoning and data extraction.  
+It is used in the backend to parse course descriptions into structured JSON fields.
+
+#### Alternatives Considered
+| Model | Pros | Cons |
+|--------|------|------|
+| GPT-4 | High accuracy, advanced reasoning | More expensive, slower for frequent parsing |
+| GPT-3.5-Turbo | Fast and affordable | Less reliable for structured extraction |
+
+#### Why We Chose GPT-4o-mini
+- Supports **structured JSON outputs** through OpenAI function calling  
+- **Lightweight and efficient**, ideal for frequent backend requests  
+- **Lower cost** while maintaining strong accuracy  
+- Seamlessly integrates with **Pydantic** validation in FastAPI  
+- We also didn't have access to the other alternative models considered.
+
+#### Learning Resources
+- [GPT-4o-mini](https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/)  
+
+---
+
+### Embedding Model: all-MiniLM-L6-v2  
+
+#### Final Choice: all-MiniLM-L6-v2  
+This **Sentence Transformers** model converts text into numerical embeddings for semantic comparison. It powers the system’s course similarity search.
+
+#### Alternatives Considered
+| Model | Pros | Cons |
+|--------|------|------|
+| OpenAI `text-embedding-3-small` | High accuracy, easy API | Requires paid API access |
+
+#### Why We Chose all-MiniLM-L6-v2
+- **Fast and lightweight** (384-dim embeddings)  
+- Runs **locally**, no API cost or latency  
+- Perfect balance of **speed and accuracy**  
+- Compatible with **NumPy + SQLite** for efficient storage and retrieval  
+- Recommended by the project lecturer
+
+#### Learning Resources 
+- [MiniLM Model](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2)  
+
+---
+
+### Structured Output Parsing  
+
+#### Final Technique: OpenAI Structured Output (Function Calling)  
+Structured output parsing allows the model to respond in **valid JSON format** based on a predefined schema, ensuring consistent and machine-readable data.
+
+#### Why We Chose Structured Output Parsing
+- Enforces **strict schema validation** using `function_call`  
+- **Minimizes parsing errors** by returning valid JSON directly  
+- Integrates smoothly with **Pydantic models** for type validation  
+- Avoids overhead of external frameworks like LangChain  
+- Recommended by the project lecturer
+
+#### Learning Resources
+- [Structured Output with Pydantic](https://platform.openai.com/docs/guides/structured-outputs)  
+
+---
+
+## References
+
+```
+- https://fastapi.tiangolo.com/
+- https://render.com/docs/deploy-fastapi
+- https://reactjs.org/docs/getting-started.html
+- https://sbert.net/
+- https://huggingface.co/sentence-transformers
+- https://vitejs.dev/guide/
+- https://render.com/docs/deploy-react
+```
