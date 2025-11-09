@@ -120,3 +120,192 @@ Deliver deployment-ready functionality by completing live service deployment, im
 | Implement color-coded logic                   | ✅ Completed   |
 | Multi-query search implementation             | ✅ Completed   |
 
+--- 
+
+# Sprint Retrospective – Sprint 4  
+**Date:** 15/09/2025  
+**Sprint Duration:** 01/09/2025 – 14/09/2025  
+**Attendees:** Navheen, Krittapas  
+
+---
+
+## Sprint Goal  
+Refine the user experience and visual design of the Course Matcher application, improve homepage usability, and ensure 24/7 availability by investigating Render upgrade options.
+
+---
+
+## What Went Well  
+
+- **Permanent Hosting Investigation:**  
+  Render pricing and upgrade tiers were successfully reviewed. The team identified cost-effective options to remove the 15-minute idle restart limitation, ensuring continuous uptime for the deployed site.
+
+- **Homepage Redesign:**  
+  A new dedicated landing page was implemented, replacing the previous BIT courses page.  
+  The redesign includes a **hero section** with the app logo and title aligned on one line, improved spacing, and central positioning relative to the search box for stronger visual hierarchy.
+
+- **Search Bar Enhancements:**  
+  The search input area was enlarged to better accommodate long or multi-paragraph queries.  
+  - Added blue focus ring for active state (instead of gray).  
+  - Increased font size and padding for readability.  
+  - Rounded corners and shadow for emphasis.  
+  - Verified Shift + Enter for new lines and fixed spacing issue with the spacebar.
+
+- **Instruction Bar Added:**  
+  Introduced a fixed **“How It Works”** bar at the bottom with clear three-step guidance:  
+  1. Paste descriptions  
+  2. We compare against database  
+  3. See results instantly
+
+- **Similarity UI Modernization:**  
+  Replaced old emoji indicators (🟢🟠🔴) with **color-coded badges** and a **progress bar** showing similarity percentage.  
+  - Introduced new `SimilarityBadge` and `SimilarityBar` components.  
+  - Centered badges below course titles for consistent alignment.  
+  - Enhanced readability and professional appearance.
+
+- **Layout and UX Fixes:**  
+  - Added extra padding to prevent overlap between content and footer.  
+  - Restricted search box height and enabled scrolling (`overflow-auto`) to keep the search button visible.  
+  - Adjusted title positioning upward per David’s design feedback for better balance.  
+  - Tested responsive scaling across multiple screen sizes and browsers.
+
+- **Setup Script Improvements:**  
+  - The `setup.bat` script now creates `.env` files in both backend and frontend directories.  
+  - Removed early exit behavior so that frontend installation continues even if backend dependencies fail.
+
+---
+
+## What Could Be Improved  
+
+- **Grouped Headers Styling:**  
+  Headers for grouped search results are functional but lack strong visual differentiation. Icons or spacing refinements could improve readability.
+
+- **Homepage Visual Variety:**  
+  While functional, the homepage could use subtle animations or dynamic highlights to make it more engaging.
+
+- **Testing Coverage:**  
+  Most UI features were manually verified, but automated testing (e.g., Jest or Playwright) should be added to ensure future consistency.
+
+---
+
+## What To Try Next Time  
+
+- Add section icons and context highlights under grouped search results to help users understand why a match appears.  
+- Integrate automated UI testing to streamline regression checks.  
+- Implement persistent uptime solution based on chosen Render upgrade plan.  
+- Enhance homepage engagement with subtle transitions or a short “About” section describing the app’s purpose.
+
+---
+
+## Sprint Outcome  
+
+| **Deliverable**                                              | **Status**       |
+|--------------------------------------------------------------|------------------|
+| Investigate Render pricing and uptime options                | ✅ Completed     |
+| Create dedicated homepage with usage instructions            | ✅ Completed     |
+| Redesign search bar with better input handling and layout    | ✅ Completed     |
+| Replace emoji indicators with badges and progress bars       | ✅ Completed     |
+| Fix search bar overflow and alignment issues                 | ✅ Completed     |
+| Improve setup.bat to handle both backend and frontend setup  | ✅ Completed     |
+
+---
+
+# Sprint Retrospective – Sprint 5  
+**Date:** 19/10/2025  
+**Sprint Duration:** 06/10/2025 – 19/10/2025  
+**Attendees:** Navheen, Krittapas  
+
+---
+
+## Sprint Goal  
+Improve developer onboarding, documentation, and maintainability.  
+Refactor the backend for structured outputs, enhance input parsing logic, and verify full end-to-end stability across frontend and backend.
+
+---
+
+## What Went Well  
+
+- **README & Wiki Improvements:**  
+  Updated the main `README.md` to include step-by-step setup, installation, and execution instructions for both **frontend** and **backend**, making it easier for new developers to start the project.  
+  Expanded the **GitHub Wiki** with pages describing:  
+  - Project architecture and folder layout  
+  - Technology stack and design rationale  
+  - Key files and how they interact across the system  
+
+- **Code Documentation Enhancements:**  
+  Added inline comments and detailed docstrings throughout key backend and frontend files.  
+  Improved code clarity and maintainability, helping future contributors understand important logic flows.
+
+- **Learning Resources Collection:**  
+  Compiled and updated a dedicated section in the Wiki with useful tutorials, documentation links, and learning materials for the project’s main technologies (FastAPI, React, Vite, Tailwind, Sentence Transformers, etc.).  
+  This ensures new contributors can get up to speed quickly.
+
+- **Backend Refactor – Structured JSON Outputs:**  
+  Refactored the backend’s `course_parser.py` to return **structured and normalized data** for each course description.  
+  The new approach makes debugging, display, and validation significantly easier.  
+  - Improved text parsing and normalization of course titles.  
+  - Enhanced multi-course detection and response organization.  
+  - Added graceful handling for missing embeddings and decoding errors.
+
+- **New Backend Models (`app/models.py`):**  
+  Introduced Pydantic models:  
+  - `Course` and `CoursesEnvelope`  
+  - Schema definitions for all course fields  
+  - Validator to auto-compute `total_learning_hours` if missing or zero  
+  These models lay the groundwork for future **AI-powered structured outputs** and **response validation**.
+
+- **Search Logic and Display Fixes:**  
+  - Replaced newline-based detection with **double-quote (" ") detection** to accurately separate multiple course descriptions in user input.  
+  - Updated logic so that user-provided course titles appear correctly in search results.  
+  - When no title is given, the system automatically displays the highest-matched course title.  
+  - Ensured smooth frontend integration with accurate per-query grouping.
+
+- **Frontend Integration Updates:**  
+  - Updated `CourseList.tsx` to render results for multiple inputs correctly.  
+  - Retained similarity badges and progress bars with responsive grid layouts.  
+  - Displayed “Matches for: …” using the actual user query rather than top results.  
+  - Improved iteration logic to group search results clearly per query.
+
+- **Testing & Verification:**  
+  - ✅ Verified that `/courses/` and `/search` endpoints return the expected structured keys and values.  
+  - ✅ Tested multiple course inputs and empty query edge cases.  
+  - ✅ Verified validators function correctly when data is missing or incomplete.  
+  - ✅ Confirmed frontend displays grouped results accurately.  
+  - ✅ Conducted full end-to-end tests — all components passed (frontend → backend → database → Render deployment).  
+
+---
+
+## What Could Be Improved  
+
+- **Automated Testing:**  
+  Most tests were manual; adding Jest (frontend) and pytest (backend) automated test suites will improve long-term stability.  
+
+- **Documentation Sync:**  
+  Some internal folder references in the Wiki need syncing after the backend refactor.  
+
+- **Performance Optimization:**  
+  Multi-course similarity search can be slow for large input sets. Future optimization of vector comparisons and caching will help scalability.  
+
+---
+
+## What To Try Next Time  
+
+- Introduce automated testing (Jest + Pytest) for CI validation.  
+- Add syntax-highlighted code samples to Wiki documentation.  
+- Implement caching or batching in Sentence Transformer embedding generation.  
+- Begin preparing AI-assisted course field extraction workflows using new Pydantic models.  
+
+---
+
+## Sprint Outcome  
+
+| **Deliverable**                                                                | **Status**       |
+|--------------------------------------------------------------------------------|------------------|
+| Update main README with setup and run instructions                              | ✅ Completed     |
+| Expand GitHub Wiki with architecture and learning resources                     | ✅ Completed     |
+| Add inline comments and docstrings across backend/frontend                      | ✅ Completed     |
+| Refactor backend JSON parsing for structured outputs                            | ✅ Completed     |
+| Add new Pydantic models (`Course`, `CoursesEnvelope`)                           | ✅ Completed     |
+| Improve search input parsing and display logic (double-quote detection)         | ✅ Completed     |
+| Conduct full end-to-end testing and verification                                | ✅ Completed     |
+
+---
