@@ -465,8 +465,61 @@ During testing, we also identified a few remaining **functional issues** in the 
 | Verify all fixes and perform final **end-to-end testing** | All Team Members | 20/10/2025 | Not Started |
 
 ### Next Steps & Meeting Schedule  
-- **Next Meeting Date:** 20/10/2025  
+- **Next Meeting Date:** 03/11/2025  
 - **Next Meeting Agenda:**  
   - Demo fixed data parsing and input handling.  
   - Review newly added file structure documentation.  
   - Conduct final testing and confirm project readiness for submission.
+
+## Meeting 12 (Final) - 03/11/2025
+
+### Attendees  
+- **Product Owner:** David  
+- **Team Members:** Navheen, Krittapas  
+
+### Meeting Summary  
+We met with David today to present and demonstrate the final version of our project. All features and requirements outlined at the beginning of the semester and throughout have been successfully completed. The final system now provides accurate course matching results using the updated **structured output parsing**, resulting in more consistent and intelligent responses.  
+
+David expressed that he was very pleased with the overall quality of the project and confirmed that we had met all the required objectives. He commended the team for our effective collaboration and progress throughout the semester. David also encouraged us to focus on our other assessments for the remainder of the semester, as this project is now considered complete.  
+
+He additionally recommended ensuring that all handover documentation for the next development team is finalized and uploaded to the repository. Although this has largely been completed, we will refine and review the documentation over the next week to guarantee a smooth transition.  
+
+### Key Discussion Points  
+
+1️⃣ **Final Project Demonstration**  
+- Presented the completed V1 build of the **Course Comparison Web Application**.  
+- Showcased **fully functional backend and frontend integration**.  
+- Demonstrated **enhanced course matching accuracy** achieved through structured AI outputs.  
+
+2️⃣ **Product Owner Feedback**  
+- David confirmed that **all project requirements** were met successfully.  
+- Praised the team’s **collaboration, documentation quality, and project execution**.  
+- Approved the project as **finalized and ready for handover**.  
+
+3️⃣ **Structured Output Enhancements**  
+- Confirmed that the new **structured parsing logic** significantly improved matching reliability.  
+- Reduces ambiguity in LLM responses and simplifies backend data handling.  
+- Now produces **consistent and explainable results** for all input queries.  
+
+4️⃣ **Handover Documentation**  
+- David advised the team to ensure all documentation for future developers is up to date.  
+- The **File Structure Documentation** and **Technology Research sections** have already been added.  
+- Final refinement of the Wiki and README will be done over the next week.  
+
+5️⃣ **Project Closure & Future Focus**  
+- David acknowledged the project as **complete and successful**.  
+- Granted approval for the team to focus on **other coursework and assessments** for the rest of the semester.  
+
+### Action Items  
+
+| Task | Assignee | Due Date | Status |
+|------|-----------|----------|--------|
+| Finalize and proofread all **handover documentation** (Wiki, README, File Structure) | All Team Members | 10/11/2025 | In Progress |
+| Archive **team meeting notes and sprint records** for continuity | Krittapas | 10/11/2025 | In Progress|
+
+### Next Steps & Project Status  
+- **Project Status:** Completed (Final Version Delivered) ✅  
+
+
+
+
