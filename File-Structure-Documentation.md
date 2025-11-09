@@ -120,8 +120,10 @@ Fixed navigation component for switching between programs and returning to the h
 
 ---
 
-### **Assets**
+### /frontend/public
 - `homeIcon.png` → Used for the navigation home button.  
 - `appBackground.jpg` → Background image used in course listing pages for visual consistency.
-
+- `courseMatcher.png` → Legacy logo.  
+- `landingIcon.png` → Current icon shown on the main landing page.  
+- `vite.svg` → Default Vite logo (kept for development reference or fallback asset). 
 ---
