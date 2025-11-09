@@ -120,7 +120,7 @@ Fixed navigation component for switching between programs and returning to the h
 
 ---
 
-### /frontend/public
+### frontend/public
 - `homeIcon.png` → Used for the navigation home button.  
 - `appBackground.jpg` → Background image used in course listing pages for visual consistency.
 - `courseMatcher.png` → Legacy logo.  
